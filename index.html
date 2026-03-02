@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GORJAZZ | הרכב ג'אז ובלוז אינטימי</title>
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark: #121212;
+            --light: #f4f4f4;
+            --gray: #2a2a2a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 5rem;
+            letter-spacing: 10px;
+            color: var(--gold);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-weight: 300;
+        }
+
+        .subtitle {
+            font-size: 1.5rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 40px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+        }
+
+        .cta-button:hover {
+            background-color: var(--gold);
+            color: var(--dark);
+        }
+
+        section {
+            padding: 100px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 50px;
+            font-weight: 300;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 1px;
+            background: var(--gold);
+            margin: 20px auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            text-align: center;
+            font-size: 1.2rem;
+        }
+
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .event-card {
+            background: var(--gray);
+            padding: 30px;
+            border-left: 3px solid var(--gold);
+            transition: transform 0.3s ease;
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .event-date {
+            color: var(--gold);
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .services {
+            background-color: #1a1a1a;
+            width: 100%;
+            max-width: none;
+        }
+
+        .service-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-item {
+            flex: 1;
+            min-width: 280px;
+            text-align: center;
+        }
+
+        .service-item h3 {
+            color: var(--gold);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        footer {
+            padding: 50px 20px;
+            text-align: center;
+            background: var(--dark);
+            border-top: 1px solid var(--gray);
+        }
+
+        .social-links {
+            margin-bottom: 20px;
+        }
+
+        .social-links a {
+            color: var(--light);
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--gold);
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 3rem; }
+            .subtitle { font-size: 1.1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GORJAZZ</h1>
+        <p class="subtitle">מסע מוזיקלי רומנטי בין ניו יורק לתל אביב. ג'אז ובלוז באווירה אינטימית ויין משובח.</p>
+        <a href="#contact" class="cta-button">להזמנת הופעה</a>
+    </header>
+
+    <section id="about">
+        <h2 class="section-title">הסיפור שלנו</h2>
+        <div class="about-content">
+            <p>
+                הרכב הג'אז GORJAZZ מביא את הוויב הניו יורקי הקלאסי ללב תל אביב. 
+                המוזיקה שלנו היא גשר תרבותי המשלב את השורשים העמוקים של הבלוז מניו אורלינס עם האלגנטיות של הג'אז המודרני.
+            </p>
+            <p>
+                אנחנו יוצרים חוויה סוחפת ויוקרתית, המותאמת במיוחד לערבים שדורשים אווירה מוקפדת, צלילים חמים ורגש אמיתי.
+            </p>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 class="section-title">השירותים שלנו</h2>
+        <div class="service-list">
+            <div class="service-item">
+                <h3>הופעות חיות</h3>
+                <p>הופעות אינטימיות בברים, מועדוני ג'אז ואירועי תרבות. חוויה המשלבת מוזיקה ויין באווירה אלגנטית.</p>
+            </div>
+            <div class="service-item">
+                <h3>קבלות פנים לחתונות</h3>
+                <p>הליווי המוזיקלי המושלם לרגעים המרגשים שלכם. ג'אז קלאסי ונעים שיוצר אווירה יוקרתית ובלתי נשכחת.</p>
+            </div>
+            <div class="service-item">
+                <h3>אירועים עסקיים</h3>
+                <p>מוזיקת רקע מתוחכמת לאירועי חברה, השקות וערבי גאלה.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="events">
+        <h2 class="section-title">הופעות קרובות</h2>
+        <div class="events-grid">
+            <div class="event-card">
+                <span class="event-date">מרץ 2026</span>
+                <h3>מועדון הג'אז תל אביב</h3>
+                <p>ערב ג'אז ובלוז אינטימי</p>
+            </div>
+            <div class="event-card">
+                <span class="event-date">אפריל 2026</span>
+                <h3>יין וג'אז ביפו</h3>
+                <p>מסע מוזיקלי מול הים</p>
+            </div>
+            <div class="event-card">
+                <span class="event-date">מאי 2026</span>
+                <h3>הופעת סטודיו מיוחדת</h3>
+                <p>הוויב הניו יורקי מגיע לעיר</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">צרו קשר</h2>
+        <div style="text-align: center;">
+            <p style="margin-bottom: 20px;">מוזמנים ליצור איתנו קשר להזמנת הופעות ופרטים נוספים</p>
+            <a href="mailto:gorjazz.duo@gmail.com" class="cta-button">שלחו לנו מייל</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/gorjazz_duo/" target="_blank">INSTAGRAM</a>
+            <a href="#">FACEBOOK</a>
+            <a href="#">YOUTUBE</a>
+        </div>
+        <p>&copy; 2026 GORJAZZ. כל הזכויות שמורות.</p>
+    </footer>
+
+</body>
+</html>
